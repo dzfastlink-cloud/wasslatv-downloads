@@ -1,0 +1,8 @@
+{
+  "versionCode": 41,
+  "versionName": "4.9.6",
+  "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/wasslatv-4.9.6.apk",
+  "sha256": "08ee62ab12ecedb5ae9d988e90587721e1834a5a8cb2a516b13a69e2d456fde9",
+  "size": 3130994,
+  "notes": "In-app update: automatic check every 24h, download with progress, signature verification before install."
+}
