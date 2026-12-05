@@ -1,9 +1,9 @@
 {
   "versionCode": 45,
-  "versionName": "4.9.10",
+  "versionName": "الإصدار الأحدث",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/wasslatv.apk",
-  "sha256": "153871004dcdfe10227ceabce7d77213df6d4561b57d6ac2ccaadf730357ac26",
-  "size": 3130994,
+  "sha256": "",
+  "size": 0,
   "assetCheck": true,
-  "notes": "إصدار اختبار التحديث التلقائي: يكفي استبدال ملف APK، وversion.json اختياري."
+  "notes": "بذرة تحديث ثابتة تعمل من 4.9.6 وما بعده. لا تعدّل هذا الملف؛ استبدل ملف APK فقط."
 }
