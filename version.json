@@ -2,7 +2,8 @@
   "versionCode": 44,
   "versionName": "4.9.9",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/wasslatv.apk",
-  "sha256": "7c2dbc4e4053fec76ffa7eb318f74dd8a2e4c047938b6bd177b436f39c36ac6a",
+  "sha256": "18d4abaa2f966f3b694b63b5077051389302ed4b87ae51dab4e22162fdea5e13",
   "size": 3130994,
-  "notes": "تحديث بأيقونة واحدة + رتوشات: تمرير الأسماء الطويلة، فواصل الإعدادات، عدّاد شريط المعلومات، وإلغاء التنزيل بـBACK."
+  "assetCheck": true,
+  "notes": "تحديث هجين: يكتشف تغيّر ملف APK تلقائياً، وversion.json اختياري للتحكم اليدوي."
 }
