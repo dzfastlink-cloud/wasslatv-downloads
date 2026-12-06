@@ -3,7 +3,7 @@
 Arabic download page for Wassla TV, hosted from this repository with GitHub Pages.
 
 ## Download
-- [ANDR-TV](https:)
+- [wasslatv.sit]
 
 
 - [All releases](https://github.com/dzfastlink-cloud/wasslatv-downloads/releases)
