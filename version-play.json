@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.3: إعادة المشغّل كما كان، وتفعيل الترجمة تلقائياً (العربية أولاً) مع احترام إيقافها.",
-    "versionName":  "1.2.3",
-    "sha256":  "1cebd8c7384ecd609d054e4a1810be1d992041a1684bbbe73816cea6e396331f",
-    "versionCode":  16,
+    "notes":  "تحديث 1.2.4: مصدر المستودع مع تحليل كل الصيغ، تبديل اللغة عربي/إنجليزي، تواريخ الاشتراك وحالة المصادر، كشف محتوى البالغين مع منع اختياري، ومزامنة صامتة.",
+    "versionName":  "1.2.4",
+    "sha256":  "aa82775c2e7fd5dcd26175a3df788d059e33f8fa488780c9a96b7321a18e24b3",
+    "versionCode":  17,
     "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk",
-    "size":  4128978
+    "size":  4148349
 }
