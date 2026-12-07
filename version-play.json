@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.2: ضبط الإطار، أيقونة تحديث بنقطة حمراء، حجم الملصقات، إعادة ضبط الواجهة، شاشة إضافة مصدر جديدة، وتحسين المشغّل.",
-    "versionName":  "1.2.2",
-    "sha256":  "bc7f73bc1215e26a3b4fd8d491b1838f75c64c62bf8dfaade04178ead8807471",
+    "notes":  "تحديث 1.2.3: إعادة المشغّل كما كان، وتفعيل الترجمة تلقائياً (العربية أولاً) مع احترام إيقافها.",
+    "versionName":  "1.2.3",
+    "sha256":  "1cebd8c7384ecd609d054e4a1810be1d992041a1684bbbe73816cea6e396331f",
     "versionCode":  16,
     "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk",
-    "size":  4129164
+    "size":  4128978
 }
