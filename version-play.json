@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.0",
-  "sha256": "d069576da804df34cf555c435f3613000470184720b8e4c628a9fa498d4d053c",
-  "size": 4112086,
-  "notes": "تحديث 1.2.0: واجهة عربية جديدة بالكامل، تحديث تلقائي داخل التطبيق، تحسين الأداء والتنقل بالريموت.",
-  "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk"
+    "notes":  "تحديث 1.2.2: ضبط الإطار، أيقونة تحديث بنقطة حمراء، حجم الملصقات، إعادة ضبط الواجهة، شاشة إضافة مصدر جديدة، وتحسين المشغّل.",
+    "versionName":  "1.2.2",
+    "sha256":  "bc7f73bc1215e26a3b4fd8d491b1838f75c64c62bf8dfaade04178ead8807471",
+    "versionCode":  15,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk",
+    "size":  4129164
 }
