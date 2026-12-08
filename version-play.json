@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.8: توحيد طريقة PLAY في مكان واحد — أيقونة مبسطة أسفل شاشة إضافة المصدر، وحذف التكرار من رأس صفحة المصادر وبطاقات PLAY 1–4.",
-    "versionName":  "1.2.8",
-    "sha256":  "9fceabe55199aefb527cd7412a142145454804a5df298beb6f1d794a184cbffe",
-    "versionCode":  21,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=21",
-    "size":  4145913
+    "notes":  "تحديث 1.2.9: دعم ملفات المستودع المشفّرة WSP1 (AES-256-GCM) مع بقاء النص العادي مدعوماً، ورفض الملفات التالفة دون مسح المصدر، وإضافة أداة تشفير للمستودع.",
+    "versionName":  "1.2.9",
+    "sha256":  "4c09554e965542f0d8770f8a8c07958badef63ecc303f8ce5e9d5496b52157df",
+    "versionCode":  22,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=22",
+    "size":  4146921
 }
