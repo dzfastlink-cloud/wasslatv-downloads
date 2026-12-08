@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.5: أربعة سيرفرات PLAY 1-4 مع أيقونة جلب من المستودع في شاشة المصادر، وتحليل كل صيغ الروابط داخل الملف، مع الحفاظ على المزامنة الصامتة.",
-    "versionName":  "1.2.5",
-    "sha256":  "62459b7dfaf38a83d789fd66064995b09695213c3ac09e7846d1ebaf70ce8c7b",
-    "versionCode":  18,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk",
-    "size":  4142563
+    "notes":  "تحديث 1.2.6: إصلاح آلية التحديث (كسر الكاش، اسم ملف بإصداره، إعادة محاولة، بديل GitHub API)، تحديث بيانات المستودع آلياً كل 12 ساعة، إظهار التحديث فقط عند توفر إصدار أحدث، ترتيب جديد للشريط الجانبي، وتحسين ملاءمة الشاشات القصيرة مع تبسيط حول التطبيق.",
+    "versionName":  "1.2.6",
+    "sha256":  "ba2cc53d11c181f36edf439548effa770682edb8cab6919f5c9a934891a1d156",
+    "versionCode":  19,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay-1.2.6.apk?v=19",
+    "size":  4145804
 }
