@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.6: إصلاح آلية التحديث (كسر الكاش، اسم ملف بإصداره، إعادة محاولة، بديل GitHub API)، تحديث بيانات المستودع آلياً كل 12 ساعة، إظهار التحديث فقط عند توفر إصدار أحدث، ترتيب جديد للشريط الجانبي، وتحسين ملاءمة الشاشات القصيرة مع تبسيط حول التطبيق.",
-    "versionName":  "1.2.6",
-    "sha256":  "ba2cc53d11c181f36edf439548effa770682edb8cab6919f5c9a934891a1d156",
-    "versionCode":  19,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay-1.2.6.apk?v=19",
-    "size":  4145804
+    "notes":  "تحديث 1.2.7: اسم APK ثابت لإصلاح التحديث الهوائي، إشعار التحديث فقط دون أيقونة في الشريط، تحسين التحديث التلقائي للمصادر (كسر الكاش، إعادة المحاولة، ثبات المصادر المحذوفة)، وإزالة تكرار زر إضافة المصدر.",
+    "versionName":  "1.2.7",
+    "sha256":  "136b2bfbbcdfbf2c89bec17ad2bbb50f3e24c056373dd1edeb4108a1293ed052",
+    "versionCode":  20,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=20",
+    "size":  4201117
 }
