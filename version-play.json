@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.4: مصدر المستودع مع تحليل كل الصيغ، تبديل اللغة عربي/إنجليزي، تواريخ الاشتراك وحالة المصادر، كشف محتوى البالغين مع منع اختياري، ومزامنة صامتة.",
-    "versionName":  "1.2.4",
-    "sha256":  "aa82775c2e7fd5dcd26175a3df788d059e33f8fa488780c9a96b7321a18e24b3",
-    "versionCode":  17,
+    "notes":  "تحديث 1.2.5: أربعة سيرفرات PLAY 1-4 مع أيقونة جلب من المستودع في شاشة المصادر، وتحليل كل صيغ الروابط داخل الملف، مع الحفاظ على المزامنة الصامتة.",
+    "versionName":  "1.2.5",
+    "sha256":  "62459b7dfaf38a83d789fd66064995b09695213c3ac09e7846d1ebaf70ce8c7b",
+    "versionCode":  18,
     "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk",
-    "size":  4148349
+    "size":  4142563
 }
