@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.7: اسم APK ثابت لإصلاح التحديث الهوائي، إشعار التحديث فقط دون أيقونة في الشريط، تحسين التحديث التلقائي للمصادر (كسر الكاش، إعادة المحاولة، ثبات المصادر المحذوفة)، وإزالة تكرار زر إضافة المصدر.",
-    "versionName":  "1.2.7",
-    "sha256":  "136b2bfbbcdfbf2c89bec17ad2bbb50f3e24c056373dd1edeb4108a1293ed052",
-    "versionCode":  20,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=20",
-    "size":  4201117
+    "notes":  "تحديث 1.2.8: توحيد طريقة PLAY في مكان واحد — أيقونة مبسطة أسفل شاشة إضافة المصدر، وحذف التكرار من رأس صفحة المصادر وبطاقات PLAY 1–4.",
+    "versionName":  "1.2.8",
+    "sha256":  "9fceabe55199aefb527cd7412a142145454804a5df298beb6f1d794a184cbffe",
+    "versionCode":  21,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=21",
+    "size":  4145913
 }
