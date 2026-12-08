@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.9: دعم ملفات المستودع المشفّرة WSP1 (AES-256-GCM) مع بقاء النص العادي مدعوماً، ورفض الملفات التالفة دون مسح المصدر، وإضافة أداة تشفير للمستودع.",
+    "notes":  "تحديث 1.2.9: دعم ملفات المستودع المشفّرة WSP1 (AES-256-GCM) مع بقاء النص العادي مدعوماً، ورفض الملفات التالفة دون مسح المصدر، ونقل روابط PLAY إلى tag go مع رجوع تلقائي إلى channels، وإضافة أداة تشفير للمستودع.",
     "versionName":  "1.2.9",
-    "sha256":  "4c09554e965542f0d8770f8a8c07958badef63ecc303f8ce5e9d5496b52157df",
+    "sha256":  "f273bedb0e8c6bdd913e9b6fe794b9d2624c3936600094c58fe1f36ed2dd8d79",
     "versionCode":  22,
     "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=22",
-    "size":  4146921
+    "size":  4171130
 }
