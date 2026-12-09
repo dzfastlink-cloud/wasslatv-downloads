@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.10: إصلاح وصول التحديث — رفع رقم الإصدار، إشعار التثبيت للحزمة الجاهزة، عدم إخفاء الإشعار نهائياً، الضغط على الإشعار يفتح المثبّت، واستئناف التنزيل يعرض رقم الإصدار. إضافة إلى تحسينات 1.2.9: مستودع WSP1 المشفّر، tag go مع رجوع channels، إخفاء مضيف المصادر، واختيار المستخدم للمصدر.",
-    "versionName":  "1.2.10",
-    "sha256":  "1e8865d4a667224153791e5279055befefe8cd5b949a7afdf4cd8d2bd1ddb7cc",
-    "versionCode":  23,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=23",
-    "size":  4148059
+    "notes":  "تحديث 1.2.11: مفتاح التحديث التلقائي في الإعدادات (مفعّل افتراضياً) يوقف الجلب الخلفي عند إيقافه، وزر تحديث المصدر يجدد بيانات المستودع (رابط/مستخدم/كلمة مرور) ثم يزامن المحتوى — للتجديد والاستعادة — إضافة إلى إصلاحات وصول التحديث في 1.2.10.",
+    "versionName":  "1.2.11",
+    "sha256":  "8cedcadf094b56ec7175cf446000e862bb29394fc7d3d649b642c6e31e9efe52",
+    "versionCode":  24,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=24",
+    "size":  4148728
 }
