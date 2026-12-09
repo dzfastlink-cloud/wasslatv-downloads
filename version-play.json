@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.11: مفتاح التحديث التلقائي في الإعدادات (مفعّل افتراضياً) يوقف الجلب الخلفي عند إيقافه، وزر تحديث المصدر يجدد بيانات المستودع (رابط/مستخدم/كلمة مرور) ثم يزامن المحتوى — للتجديد والاستعادة — إضافة إلى إصلاحات وصول التحديث في 1.2.10.",
-    "versionName":  "1.2.11",
-    "sha256":  "8cedcadf094b56ec7175cf446000e862bb29394fc7d3d649b642c6e31e9efe52",
-    "versionCode":  24,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=24",
-    "size":  4148728
+    "notes":  "تحديث 1.2.12: خط تقدم رفيع دائم في المشغّل، تعطيل مصدر بدل حذفه، نسخ احتياطي واستيراد، مؤقت نوم، وضع تلفاز بطيء، آخر تحديث في بطاقة المصدر.",
+    "versionName":  "1.2.12",
+    "sha256":  "1358862ff46363c81ee109985a05559ac514549e956d59a5518246c337b92719",
+    "versionCode":  25,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=25",
+    "size":  4162167
 }
