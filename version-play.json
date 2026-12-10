@@ -1,8 +1,8 @@
 {
-    "notes":  "إصلاح شريط التقدم في المشغّل: يمتلئ فعلياً، ومؤشر بث حي عند غياب المدة · رفع الشريط بعيداً عن حافة الشاشة · المصادر والإعدادات أسفل شريط التنقل · أيقونات أوضح للأفلام والمسلسلات",
-    "versionName":  "1.2.14",
-    "sha256":  "0831bd122dc537f71288c085a2080b3e88b8ea93ffbbbe2cdf527c0a9bf8c0fd",
-    "versionCode":  27,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=27",
-    "size":  4157827
+    "notes":  "أيقونة الأفلام لوحة كلاكيت وأيقونة المسلسلات تلفاز · إبقاء شريط تقدم واحد داخل أدوات المشغّل (حُذف الشريط الثابت المكرر) · إصلاح امتلاء شريط التقدم و«مباشر» عند غياب المدة",
+    "versionName":  "1.2.15",
+    "sha256":  "bc0539003d6257b025143066e88a75dc2e9e1a3bc08b51bf26ea478b58dea600",
+    "versionCode":  28,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=28",
+    "size":  4161175
 }
