@@ -1,8 +1,8 @@
 {
-    "notes":  "PLAY بجلب ظاهر · نسخ احتياطي في التنزيلات/WASSLA + استعادة فورية · بطاقة تحديث واحدة وشريط رفيع · فلتر المحتوى · مشغل خارجي · شعار أسرع · خط تقدم أوضح · شريط تنقل أنظف",
-    "versionName":  "1.2.13",
-    "sha256":  "007414858a9c768fe2bcd8f864373192baac3e4f2b1b628675c913776af158e1",
-    "versionCode":  26,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=26",
-    "size":  4194747
+    "notes":  "إصلاح شريط التقدم في المشغّل: يمتلئ فعلياً، ومؤشر بث حي عند غياب المدة · رفع الشريط بعيداً عن حافة الشاشة · المصادر والإعدادات أسفل شريط التنقل · أيقونات أوضح للأفلام والمسلسلات",
+    "versionName":  "1.2.14",
+    "sha256":  "0831bd122dc537f71288c085a2080b3e88b8ea93ffbbbe2cdf527c0a9bf8c0fd",
+    "versionCode":  27,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=27",
+    "size":  4157827
 }
