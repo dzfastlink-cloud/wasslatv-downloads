@@ -1,8 +1,8 @@
 {
-    "notes":  "تحديث 1.2.12: خط تقدم رفيع دائم في المشغّل، تعطيل مصدر بدل حذفه، نسخ احتياطي واستيراد، مؤقت نوم، وضع تلفاز بطيء، آخر تحديث في بطاقة المصدر.",
-    "versionName":  "1.2.12",
-    "sha256":  "1358862ff46363c81ee109985a05559ac514549e956d59a5518246c337b92719",
-    "versionCode":  25,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=25",
-    "size":  4162167
+    "notes":  "PLAY بجلب ظاهر · نسخ احتياطي في التنزيلات/WASSLA + استعادة فورية · بطاقة تحديث واحدة وشريط رفيع · فلتر المحتوى · مشغل خارجي · شعار أسرع · خط تقدم أوضح · شريط تنقل أنظف",
+    "versionName":  "1.2.13",
+    "sha256":  "007414858a9c768fe2bcd8f864373192baac3e4f2b1b628675c913776af158e1",
+    "versionCode":  26,
+    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=26",
+    "size":  4194747
 }
