@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "20717562860fcf8e7d77691d582d0d85057fa6c92e0f411f9b9302553c401257",
-  "size": 3898873,
-  "notes": "WASSLA TV LITE 1.0.6: تثبيت التحديثات عبر جلسة PackageInstaller الرسمية (إصلاح توقف فتح المثبت على بعض أجهزة التلفاز)"
+  "sha256": "9f74c9f912c1407b6f1b744f42fd3e813eb09c485aabc53838e21313d1203f72",
+  "size": 3899188,
+  "notes": "WASSLA TV LITE 1.0.7: تشخيص التثبيت على الشاشة (حالة الجلسة ورمز الخطأ) ومتابعة حتى 90 ثانية"
 }
