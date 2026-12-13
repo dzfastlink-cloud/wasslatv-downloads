@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "07d9b26478b8681e628e15d6955bffa33a0e7cb6ef99e4d484895a710dfd3de7",
-  "size": 3896436,
-  "notes": "WASSLA TV LITE 1.0.3: تباين أقوى للألوان الفاتحة (سماوي أعمق ونصوص أوضح)، إصلاح نقاط التحديث"
+  "sha256": "a9df6258cca669c21b9f9859ad80fea868b2ba78fa9cb65849334599e08952e1",
+  "size": 3896439,
+  "notes": "WASSLA TV LITE 1.0.4: مؤشر الجودة والمخزن في شريط المعلومات، إصلاح نقاط التحديث كاملة (تجربة آلية الوصول)"
 }
