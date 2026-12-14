@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.22",
+  "versionCode": 24,
+  "versionName": "1.0.23",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "2caaad4db91ba0295a4065105886e1b8cf28c0618ca60a815a68903c9d2bee04",
-  "size": 3076168,
-  "notes": "WASSLA TV LITE 1.0.22: قبول التحديث من إشعار الفتح بـOK مباشرة + شاشة سجل التحديثات"
+  "sha256": "3e63f40a201de98d792304e2335b0f48e45ffd58c93522b6a43e39f4c0aa5cb4",
+  "size": 3076165,
+  "notes": "WASSLA TV LITE 1.0.23: نسخة اختبار إشعار التحديث عند الفتح (يظهر عند الإقلاع ثم OK للقبول المباشر)"
 }
