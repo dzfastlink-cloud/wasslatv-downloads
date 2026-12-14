@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "5.0.18",
+  "versionCode": 73,
+  "versionName": "5.0.19",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/wasslatv.apk",
-  "sha256": "f6eb143bc88611de91168bbc1ffb32f30d3a090f2467c25b1acf9264ca8a343f",
-  "size": 3958631,
-  "notes": "WASSLA TV 5.0.18: نسخة اختبار إشعار التحديث عند الفتح (يظهر عند الإقلاع ثم OK للقبول المباشر)"
+  "sha256": "2dc5fca4b95bdcb092e7aff39863463448f17198fee994f6d8f6031bab47db70",
+  "size": 3962727,
+  "notes": "WASSLA TV 5.0.19: قبول التحديث من إشعار الفتح بـOK + شاشة تحديث مخصصة كاملة بمعلومات النسخة وميزاتها وشريط تقدم"
 }
