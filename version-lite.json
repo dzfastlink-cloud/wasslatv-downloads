@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
+  "versionCode": 15,
+  "versionName": "1.0.14",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "85305562e2f7d6bd2a6832a5b1b02eae1254bb63d827f7f8697a674960927732",
-  "size": 3899632,
-  "notes": "WASSLA TV LITE 1.0.13: اختبار حي لآلية التحديث المصلحة من داخل التطبيق (إذن التثبيت + ترتيب TV + جلسة محروسة)"
+  "sha256": "a6fbf6fe6ac18179d9e1391e13c54b66938bfc27186344786b3d31c6f4c927d7",
+  "size": 3903234,
+  "notes": "WASSLA TV LITE 1.0.14: تفعيل المسرّعات المتوازية أصلياً (جلب استباقي للمقاطع بكاش محدود حتى 3 وتراجع آمن) + إصلاحات التثبيت والإقلاع"
 }
