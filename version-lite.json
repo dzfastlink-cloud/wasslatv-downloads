@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.16",
+  "versionCode": 18,
+  "versionName": "1.0.17",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "7fdcf4e941da50915e8be9254a7142ddac08b3fcb346be3a5e5c202162455dcc",
-  "size": 3903485,
-  "notes": "WASSLA TV LITE 1.0.16: فحص تحديث تلقائي عند الفتح بإشعار غير مقاطع مع رفض مؤقت (تذكير بعد 24 ساعة مرة واحدة)، تنزيل يدوي فقط"
+  "sha256": "39b0e8e494833e1b1e8bdd5970ee8cc2be4d3e151806d405a705eae8ee49f7bf",
+  "size": 3063972,
+  "notes": "WASSLA TV LITE 1.0.17: كاش تحليل القوائم عند الإقلاع (بدء أسرع)، توقيع إصدار ثابت (سحابياً ومحلياً)، إصلاحات التثبيت والإقلاع السابقة"
 }
