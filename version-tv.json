@@ -1,0 +1,8 @@
+{
+  "versionCode": 71,
+  "versionName": "5.0.17",
+  "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/wasslatv.apk",
+  "sha256": "5ff131c2d14ceff572b13bc8be50e178da6ae91a4bcf38a9b71316b652ee216e",
+  "size": 3958631,
+  "notes": "WASSLA TV 5.0.17: فحص تحديث موثوق عبر ملف النسخة الخام (بدل واجهة API البطيئة) + فحص مجبور عند الفتح"
+}
