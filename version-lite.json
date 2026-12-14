@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
+  "versionCode": 21,
+  "versionName": "1.0.20",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/lite/wasslatvlite.apk",
-  "sha256": "f413ae87093cb734c1bf1e679016ba944d6bf7e3ef104006ddfbfc1570593894",
-  "size": 3065631,
-  "notes": "WASSLA TV LITE 1.0.19: صوت تنقل خفيف (معطّل افتراضياً) + إصلاح وصول إشعار التحديث عند فتح التطبيق (فحص مجبور عند الإقلاع)"
+  "sha256": "b40c0ffb0396017b583633313829404652333b2b6943bf6bde2e3720b24f4312",
+  "size": 3074546,
+  "notes": "WASSLA TV LITE 1.0.20: لغات الواجهة العربية/الإنجليزية/الفرنسية (اختيار من الواجهة، العربية افتراضية)"
 }
