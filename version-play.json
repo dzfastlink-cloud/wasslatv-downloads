@@ -1,8 +1,8 @@
 {
-    "notes":  "إصلاح اتجاه التقدم في العربية: شريط المشغّل يمتلئ دائماً مع سهم اليمين · رسائل تقديم/تأخير بالنص بدل الأسهم (كانت تنقلب في RTL)",
-    "versionName":  "1.2.16",
-    "sha256":  "c7cf92feb9dba8ca08711c4f800cfeb2811b025fa3fc67aa87e50f23989d2a20",
-    "versionCode":  29,
-    "url":  "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=29",
-    "size":  4157690
+    "notes": "1.2.17: سلاسة المشغل (تسارع التقديم والتأخير مع دمج الطلبات، شريط مخزن أمامي، بدء HLS أسرع وإعادة محاولة عند أخطاء الشبكة) وروابط PLAY من مسار up",
+    "versionName": "1.2.17",
+    "sha256": "591f9243fa7de4579d5c71602a35e6f9cbdd3e50b2d7aea57c13e6fa72b4eb29",
+    "versionCode": 30,
+    "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=30",
+    "size": 4159091
 }
