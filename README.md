@@ -6,7 +6,8 @@ Arabic download page for Wassla TV, hosted from this repository with GitHub Page
 -[wasslatv.sit](https://wasslatv.blogspot.com/)
 - [All releases](https://github.com/dzfastlink-cloud/wasslatv-downloads/releases)
 
--[stream]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/wasslastream )
-                                                                                                                                                               
- -[lite ]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/lite  )                                                                                                                                                                   
+   -[wasslatv ](  https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/up )                                                                                                                                                     -[lite ]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/lite  )                       
+   -[stream]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/wasslastream )  
+                                                                                                                                     
+ 
 The landing page links directly to the published APK and Windows installer. Only use channel sources you are authorized to access.
