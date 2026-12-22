@@ -1,8 +1,8 @@
 {
-    "notes": "1.2.17: سلاسة المشغل (تسارع التقديم والتأخير مع دمج الطلبات، شريط مخزن أمامي، بدء HLS أسرع وإعادة محاولة عند أخطاء الشبكة) وروابط PLAY من مسار up",
-    "versionName": "1.2.17",
-    "sha256": "591f9243fa7de4579d5c71602a35e6f9cbdd3e50b2d7aea57c13e6fa72b4eb29",
-    "versionCode": 30,
-    "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=30",
-    "size": 4159091
+    "notes": "1.2.18: روابط المصادر الجديدة من مسار up (PLAY1-4) — حدّث المصادر بعد التثبيت",
+    "versionName": "1.2.18",
+    "sha256": "bb17b4c8083b5bcbc74b2d0e59a5c8d4f6888c8ab93554bf1047b559de6ba470",
+    "versionCode": 31,
+    "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/wasslaplay.apk?v=31",
+    "size": 4158575
 }
