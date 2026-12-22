@@ -6,7 +6,10 @@ Arabic download page for Wassla TV, hosted from this repository with GitHub Page
 -[wasslatv.sit](https://wasslatv.blogspot.com/)
 - [All releases](https://github.com/dzfastlink-cloud/wasslatv-downloads/releases)
 
-   -[wasslatv ](  https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/up )                                                                                                                                                     -[lite ]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/lite  )                       
+   -[wasslatv ](  https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/up )
+
+   -[lite ]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/lite  )                       
+
    -[stream]( https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/tag/wasslastream )  
                                                                                                                                      
  
