@@ -2,8 +2,8 @@
   "versionCode": 58,
   "versionName": "5.0.4",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/WasslaTV-Mobile.apk",
-  "sha256": "503c59c8c36c6ae7d1fbf737f11cb742689c5b84a0e97d62bb8deec50683fd37",
-  "size": 4401424,
+  "sha256": "5593da06ecc105f7baf03e35285ee3c3f41b7e4a5cc988517319b5200ef77a4f",
+  "size": 9261650,
   "assetCheck": true,
-  "notes": "5.0.4 موبايل: تكيف لمسي كامل (نقر القوائم والقنوات ولوحة الحروف، اتجاه حر، أهداف لمس كبيرة) — قناة تحديث الموبايل فقط"
+  "notes": "5.0.4 موبايل أصيل (Compose من الصفر): قنوات مباشرة ببحث وتصنيفات ومفضلة، مشغل لمسي بسحب عمودي وPiP — قناة تحديث موبايل TV فقط"
 }
