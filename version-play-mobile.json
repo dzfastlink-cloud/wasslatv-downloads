@@ -1,8 +1,8 @@
 {
-    "notes": "1.2.19 موبايل: تكيف لمسي كامل (اتجاه حر، نقر المشغل وشريط التقدم، تخطيط شاشات صغيرة) — قناة تحديث الموبايل فقط",
+    "notes": "1.2.19 موبايل أصيل (Compose من الصفر): مكتبة أفلام ومسلسلات، رئيسية ومتابعة مشاهدة، مشغل لمسي بإيماءات وPiP — قناة تحديث موبايل Play فقط",
     "versionName": "1.2.19",
-    "sha256": "7b39704656b23d34420347f1618fdd97d4782c7f5f17cd348df41490940e2b54",
+    "sha256": "894ec83930efc45a39fa9a9c41e00dbf62b5de09a0e1afd99b315bc0f883c34c",
     "versionCode": 32,
     "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/up/WasslaPlay-Mobile.apk?v=32",
-    "size": 4158881
+    "size": 9327312
 }
