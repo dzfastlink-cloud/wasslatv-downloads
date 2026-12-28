@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "5.0.5",
+  "versionCode": 60,
+  "versionName": "5.0.6",
   "url": "https://github.com/dzfastlink-cloud/wasslatv-downloads/releases/download/appandroid/WasslaTV-Mobile.apk",
-  "sha256": "7b8a1de8bc66106a8639f68f43c25c92056ec8db471cfe3958550c5869ead1d2",
+  "sha256": "7d1f1caaaffbd45bf55cce3bbc6c1fc0bd8820657957c26cee62d05249e67de0",
   "size": 9294476,
   "assetCheck": true,
-  "notes": "5.0.5 موبايل: كل المصادر والمفضلة الشاملة، تصنيفات المجموعات، مصادر مخصصة، إعادة ترتيب، إصلاح الأبعاد وPiP وإعادة المحاولة"
+  "notes": "5.0.6 موبايل: قناة التحديث مطابقة للنسخة المرفوعة (بيان ثم متابعة ملف الموبايل نفسه) — لا خلط مع التلفاز"
 }
